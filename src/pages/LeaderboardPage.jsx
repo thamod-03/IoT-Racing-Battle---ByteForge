@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { fetchLeaderboard } from "../services/leaderboardService";
 import LeaderboardPlayerCard from "../components/LeaderboardPlayerCard";
 import LeaderboardTable from "../components/LeaderboardTable";
-import { fetchFullNameByUsername } from "../services/UserService";
+import { fetchFullNameByUsername } from "../services/userService";
 
 const LeaderboardPage = () => {
   const [path, setPath] = useState(1);

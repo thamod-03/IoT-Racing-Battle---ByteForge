@@ -3,7 +3,7 @@ import { db } from "../firebaseConfig";
 import { collection, getDocs } from "firebase/firestore";
 import MatchCard from "../components/MatchCard";
 import MatchDetailsModal from "../components/MatchDetailsModal";
-import { fetchFullNameByUsername } from "../services/UserService";
+import { fetchFullNameByUsername } from "../services/userService";
 
 const RecentMatchesPage = () => {
   const [matches, setMatches] = useState([]);
@@ -168,11 +168,10 @@ const RecentMatchesPage = () => {
                       <button
                         key={page}
                         onClick={() => goToPage(page)}
-                        className={`h-11 w-11 rounded-xl font-bold transition ${
-                          currentPage === page
+                        className={`h-11 w-11 rounded-xl font-bold transition ${currentPage === page
                             ? "bg-blue-600 text-white shadow-md"
                             : "border border-slate-300 bg-white text-slate-600 hover:bg-slate-50"
-                        }`}
+                          }`}
                       >
                         {page}
                       </button>
