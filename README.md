@@ -262,7 +262,6 @@ VITE_MESSAGING_SENDER_ID=your_sender_id
 VITE_APP_ID=your_app_id
 ```
 
-> **Never commit your `.env` file.** It is already listed in `.gitignore`.
 
 You can find these values in your **Firebase Console -> Project Settings -> Your Apps -> SDK setup and configuration**.
 
